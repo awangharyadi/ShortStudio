@@ -1,0 +1,22 @@
+# Berisi API key: jangan pernah masuk Git
+kunci.local.json
+studio-shorts-lokal*.html
+*.local.json
+
+# Lingkungan Python dan cache
+.venv*/
+__pycache__/
+*.pyc
+
+# Folder kerja dan model besar di Mac
+GPT-SoVITS/
+footagevid/
+Musik/
+*.mp4
+*.mov
+*.wav
+*.mp3
+!ev/**
+
+# macOS
+.DS_Store
