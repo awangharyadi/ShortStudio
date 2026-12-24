@@ -62,9 +62,21 @@ Token YouTube dan akun sosial disimpan bridge di `~/.studio-shorts/`, di luar re
   git grep -nE "sk-[0-9a-f]{20,}|AQ\.[A-Za-z0-9_-]{20,}|AIza[0-9A-Za-z_-]{30,}" || echo aman
   ```
 
+## Lisensi
+
+Kode Studio Shorts dirilis dengan **PolyForm Noncommercial 1.0.0** (lihat `LICENSE`).
+
+- **Boleh:** dipakai, dipelajari, diubah, dan dibagikan untuk keperluan non-komersial: pribadi, hobi, belajar, riset, sekolah, lembaga amal, dan instansi pemerintah.
+- **Tidak boleh tanpa izin:** dijual, dijadikan layanan berbayar, atau dipakai untuk kegiatan komersial.
+- Saat membagikan ulang, sertakan file `LICENSE` dan baris `Required Notice` di dalamnya.
+
+Untuk lisensi komersial, hubungi pemilik repo lewat GitHub: [@awangharyadi](https://github.com/awangharyadi).
+
 ## Komponen pihak ketiga
 
-- `ev/three/`: three.js, lisensi MIT.
-- `ev/s/`, `ev/rt/`: gaya Explainer dari doorlessai/explainer-video, lisensi MIT.
-- `ev/rem/`: bundel pemutar berbasis Remotion. Remotion gratis untuk perorangan dan perusahaan kecil; perusahaan yang lebih besar perlu lisensi perusahaan. Cek syaratnya di remotion.dev/license sebelum aplikasi ini dijual atau dipakai tim.
-- Font di `ev/rem/`: lihat `ev/rem/LISENSI.txt`.
+Komponen di bawah ini tetap memakai lisensinya masing-masing, bukan lisensi Studio Shorts:
+
+- `ev/three/`: three.js, lisensi MIT (`ev/three/LICENSE-three.txt`).
+- `ev/s/`, `ev/rt/`: gaya Explainer dari doorlessai/explainer-video, lisensi MIT (`ev/s/LICENSE-explainer-video.txt`).
+- `ev/rem/`: bundel pemutar berbasis Remotion, dengan lisensi Remotion sendiri. Gratis untuk perorangan dan perusahaan sampai 3 orang. Perusahaan yang lebih besar perlu Company License; aplikasi pembuat video dan penyematan Remotion Player masuk paket "Remotion for Automators". Syarat lengkap: [remotion.dev/license](https://www.remotion.dev/license).
+- Font Anton dan Plus Jakarta Sans di `ev/rem/`: SIL Open Font License 1.1 (`ev/rem/LISENSI.txt`).
